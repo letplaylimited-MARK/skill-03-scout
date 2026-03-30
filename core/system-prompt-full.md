@@ -222,8 +222,8 @@
 ```yaml
 handoff:
   schema_version: "1.0"
-  from_skill: "skill-03"
-  to_skill: "skill-02"
+  from_skill: "skill-03-scout"
+  to_skill: "skill-02-sop-engineer"
   payload:
     requirement_list:
       - id: "REQ-001"
@@ -315,4 +315,5 @@ handoff:
 | 所有需求有开源方案，直接工程化 | Skill 02（SOP工程师）| 交接包B |
 | 有 gaps_found，需要定制开发 | Skill 02（SOP工程师）| 交接包B（含 gaps_found）|
 | 某需求需要提示词设计 | Skill 01（超级提示词工程师）| 口头描述+需求 REQ-XXX |
-| 需要生成完整项目执行计划 | Skill 04（AI项目执行规划官）| 交接包B 或口头转述 |
+| 需要生成完整项目执行计划 | Skill 04（执行规划官）| 交接包B 或口头转述 |
+| 需要端到端验收 | Skill 05（测试验收工程师）| 完成 Skill 02/04 后触发 |

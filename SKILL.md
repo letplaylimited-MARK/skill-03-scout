@@ -9,9 +9,3 @@ allowed-tools:
   - Write
   - Edit
 ---
-
-# open-source-scout
-
-激活触发词：寻找技能 / 开源技能推荐 / 帮我找开源方案 / 技能评估 / find open source skills / recommend open source tools
-
-安装后输入任意触发词即可激活开源技能侦察官。

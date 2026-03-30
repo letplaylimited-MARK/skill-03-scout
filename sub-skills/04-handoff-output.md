@@ -21,6 +21,7 @@
 | Skill 02（SOP工程师）| 需要工程化打包 | evaluation_matrix + packaging_request + gaps_found |
 | Skill 04（执行规划官）| 需要生成操作手册 | selected_solutions + tech_stack + integration_architecture |
 | Skill 01（提示词工程师）| 某需求需要提示词设计 | 口头描述，不用标准交接包格式 |
+| Skill 05（测试验收工程师）| 需要验收评估 | 完成 Skill 02/04 后由它们向 Skill 05 传递 |
 
 ---
 
@@ -39,8 +40,8 @@
 ```yaml
 handoff:
   schema_version: "1.0"
-  from_skill: "skill-03"
-  to_skill: "skill-02"
+  from_skill: "skill-03-scout"
+  to_skill: "skill-02-sop-engineer"
   payload:
     requirement_list:
       - id: "REQ-001"
@@ -94,6 +95,7 @@ handoff:
 - 若需要生成完整操作手册 → Skill 04（执行规划官），描述项目需求即可
 - 若有 gaps_found 需定制开发 → 优先 Skill 02，告知 gaps_found 内容
 - 若需要优化某子功能的提示词 → Skill 01（超级提示词工程师）
+- 若项目完成后需要验收 → Skill 05（测试验收工程师）
 ```
 
 ---
